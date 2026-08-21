@@ -1,8 +1,9 @@
 <p align="center">
-  <img src="logo.png" width="88" height="88" alt="fracturelabdev">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="logo-lockup-dark.png">
+    <img src="logo-lockup.png" width="340" alt="fracturelab">
+  </picture>
 </p>
-
-# fracturelabdev
 
 **AI を使う／AI が使うツールを、動くコードとして公開する。**
 
