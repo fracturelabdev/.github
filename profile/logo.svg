@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="512" height="512" role="img">
+  <title>fracturelabdev</title>
+  <rect width="100" height="100" rx="20" fill="#2f5d50"/>
+  <g fill="none" stroke="#f6f5f1" stroke-width="13" stroke-linecap="butt">
+    <path d="M27 79 V39.5 A12 12 0 0 1 39 27.5 H73" stroke-dasharray="72.35 4 16.00"/>
+    <path d="M27 53.5 H61"/>
+  </g>
+</svg>
