@@ -20,11 +20,12 @@ GitHub の非公開報告が使えるリポジトリでは、そちらを使っ�
 
 - `fracturelabdev` 配下の **public リポジトリ**
 - `fracturelab.dev`（apex）
+- **public リポジトリと同じ名前のサブドメイン**（例: `quirkbench.fracturelab.dev`）
 
 **対象外:**
 
-- **`fracturelab.dev` のサブドメインで稼働しているサービス**（`nte` / `x402explorer` / `coffee` など）。
-  これらは Organization の管理下にない個人のサービスで、運営系統が別です
+- **上記以外の `fracturelab.dev` のサブドメイン。** Organization の管理下にない個人のサービスで、
+  運営系統が別です
 - 依存ライブラリそのものの脆弱性。上流へ報告してください（このリポジトリでの影響の報告は歓迎します）
 - fork および改変された配布物
 
